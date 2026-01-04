@@ -1,0 +1,14 @@
+.group-list {
+  list-style: none;
+  padding: 0;
+}
+
+.group-list li {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.group-list li:hover {
+  background: #f8fafc;
+}

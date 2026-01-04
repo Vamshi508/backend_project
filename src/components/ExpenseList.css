@@ -1,0 +1,7 @@
+.expense-list li {
+  background: var(--card);
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}

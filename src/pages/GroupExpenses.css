@@ -1,0 +1,7 @@
+.expenses-container {
+  padding: var(--space);
+}
+
+.settlement-btn {
+  margin-top: 16px;
+}

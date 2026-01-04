@@ -1,0 +1,11 @@
+.expense-form {
+  background: var(--card);
+  padding: var(--space);
+  border-radius: var(--radius);
+  margin-bottom: var(--space);
+}
+
+.expense-form input,
+.expense-form select {
+  margin-bottom: 10px;
+}
